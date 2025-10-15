@@ -1,0 +1,38 @@
+# News Article Political Bias Classification
+
+A **Natural Language Processing (NLP)** machine learning project that classifies news articles by their **political bias** (e.g., *Left*, *Center*, *Right*).  
+It uses **TF-IDF vectorization** and a **Logistic Regression** classifier to analyze article text and predict its political leaning.
+
+---
+
+## 📘 Project Overview
+
+This project applies **text classification** techniques to detect the political bias of news articles.  
+By training on labeled article data, the model learns patterns in language that correspond to political leanings.
+
+**Main features:**
+- Cleans and preprocesses raw text data  
+- Transforms text using **TF-IDF Vectorization**  
+- Trains a **Logistic Regression** classifier  
+- Evaluates model performance with **accuracy**, **classification report**, and **confusion matrix**  
+- Supports **interactive predictions** for custom user input  
+
+---
+
+## 🧠 Technologies Used
+
+- Python 3.x  
+- pandas  
+- scikit-learn  
+- seaborn  
+- matplotlib  
+- numpy  
+
+---
+
+## ⚙️ Installation
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/TechieTweet/News-Article-Political-Bias-Classification.git
+   cd News-Article-Political-Bias-Classification
