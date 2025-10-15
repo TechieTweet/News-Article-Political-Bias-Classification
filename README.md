@@ -36,3 +36,10 @@ By training on labeled article data, the model learns patterns in language that 
    ```bash
    git clone https://github.com/TechieTweet/News-Article-Political-Bias-Classification.git
    cd News-Article-Political-Bias-Classification
+
+## Dataset
+Due to file-size limits, the full dataset is hosted externally:  
+👉 [Download political_bias.csv](https://drive.google.com/file/d/1LRA__JZbdLxGIc_UwJm-CjELR2nQG36C/view?usp=sharing)
+
+Place it in the project root before running the notebook.
+
