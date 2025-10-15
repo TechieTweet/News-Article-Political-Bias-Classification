@@ -37,9 +37,41 @@ By training on labeled article data, the model learns patterns in language that 
    git clone https://github.com/TechieTweet/News-Article-Political-Bias-Classification.git
    cd News-Article-Political-Bias-Classification
 
-## Dataset
+2. Install dependencies:
+   ```bash
+   pip install scikit-learn pandas matplotlib seaborn
+
+3. Dataset
 Due to file-size limits, the full dataset is hosted externally:  
 👉 [Download political_bias.csv](https://drive.google.com/file/d/1LRA__JZbdLxGIc_UwJm-CjELR2nQG36C/view?usp=sharing)
 
 Place it in the project root before running the notebook.
 
+---
+## The notebook steps:
+- Load dataset
+- Clean and preprocess data
+- Train/test split
+- Train model (TF-IDF + Logistic Regression)
+- Evaluate model
+- Predict custom political statements
+
+---
+## Example Output
+- Accuracy: ~85–95% (depending on dataset)
+- Metrics: Precision, Recall, F1-score
+- Visualization: Confusion Matrix heatmap
+
+---
+## Interactive Prediction
+You can test your own political statement in the notebook:
+   ```bash
+   Enter a political statement (or type 'exit' to quit):
+   > The government should increase social welfare programs.
+   Predicted Bias: Left
+```
+---
+## 📊 Outputs
+After training, the notebook saves:
+- classification_report.csv — model performance metrics
+- confusion_matrix.png — visual confusion matrix
