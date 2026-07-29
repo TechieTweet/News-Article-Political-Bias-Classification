@@ -34,7 +34,7 @@ By training on labeled article data, the model learns patterns in language that 
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/TechieTweet/News-Article-Political-Bias-Classification.git
+   git clone https://github.com/swathidotdev/News-Article-Political-Bias-Classification.git
    cd News-Article-Political-Bias-Classification
 
 2. Install dependencies:
